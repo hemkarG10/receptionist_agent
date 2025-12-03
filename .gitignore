@@ -29,7 +29,11 @@ logs/
 
 # Outputs
 outputs/
+# Ignore generated markdown files, but keep documentation
 *.md
+!README.md
+!ARCHITECTURE.md
+!TRAINING.md
 
 # IDE
 .vscode/
