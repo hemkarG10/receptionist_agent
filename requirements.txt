@@ -1,0 +1,24 @@
+# Requirements for Lumi AI Receptionist Agent
+# Python 3.12+ (for OpenAI Agents SDK)
+
+# Core dependencies
+openai>=1.0.0  # OpenAI Agents SDK
+pydantic>=2.0.0  # For data models
+python-dotenv>=1.0.0  # For .env file loading
+
+# Optional: For Anthropic Claude (alternative to OpenAI)
+anthropic>=0.18.0
+
+# Optional: For enhanced NLP capabilities (if you want to extend)
+# nltk>=3.8
+# spacy>=3.4.0
+# transformers>=4.20.0
+
+# Optional: For web interface
+# flask>=2.0.0
+# flask-cors>=3.0.0
+
+# Optional: For data analysis
+# pandas>=1.5.0
+# numpy>=1.23.0
+

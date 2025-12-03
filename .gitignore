@@ -1,0 +1,50 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Data files
+data/bookings.csv
+data/*.csv
+data/*.json
+data/*.jsonl
+
+# Training data
+training_data.json
+training_data_*.json
+fine_tune_data.jsonl
+
+# Logs
+logs/
+*.log
+
+# Outputs
+outputs/
+*.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
